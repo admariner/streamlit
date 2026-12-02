@@ -72,7 +72,7 @@ dependencies = [
   "pydeck>=0.8.0b4,<1",
   # Release builds generate Python protobuf code with protoc 26.1, whose
   # corresponding minimum runtime version is protobuf 5.26.1.
-  "protobuf>=5.26.1,<8",
+  "protobuf>=7.36.2,<8",
   # PyArrow 25.0.0 can segfault when first imported from a short-lived worker thread.
   # See https://github.com/apache/arrow/issues/50471.
   "pyarrow>=7.0,!=25.0.0,<26",
